@@ -1,0 +1,52 @@
+{
+  "name": "@integra-markets/sdk",
+  "version": "0.1.0",
+  "description": "Official TypeScript client for the Integra Markets API — commodity sentiment + prediction-market connectors.",
+  "author": {
+    "name": "Integra Markets",
+    "email": "contact@integramarkets.app",
+    "url": "https://integramarkets.app"
+  },
+  "license": "Apache-2.0",
+  "homepage": "https://docs.integramarkets.app",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Centori/integra-markets-sdk.git",
+    "directory": "typescript"
+  },
+  "bugs": {
+    "url": "https://github.com/Centori/integra-markets-sdk/issues"
+  },
+  "keywords": [
+    "integra",
+    "integra-markets",
+    "sentiment",
+    "commodities",
+    "polymarket",
+    "kalshi",
+    "prediction-markets",
+    "finance"
+  ],
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "module": "./dist/esm/index.js",
+  "sideEffects": false,
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsc && tsc -p tsconfig.esm.json",
+    "prepare": "npm run build"
+  },
+  "devDependencies": {
+    "typescript": "^4.0 || ^5.0"
+  }
+}
